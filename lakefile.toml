@@ -1,0 +1,26 @@
+name = "NRS3Horizonte"
+defaultTargets = ["NRS3Horizonte", "NRS3HorizonteYM"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "NavaRobertsonIndependent"
+git = "https://github.com/naype888-cloud/nava-robertson-schrodinger.git"
+rev = "354921a62b69cc90b07811cde7c6d038977578c8"
+
+[[lean_lib]]
+name = "NRS3Bekenstein"
+
+[[lean_lib]]
+name = "NRS3DeSitter"
+
+[[lean_lib]]
+name = "NRS3Horizonte"
+
+[[lean_lib]]
+name = "FibreSurgery"
+roots = ["FibreSurgery", "FibreBand", "SpectralGap", "TreeBound", "PolymerBound", "Z2AreaLaw", "AreaBound", "AreaLawBound", "CubeAreaLaw", "SurgeryGapClosure"]
+
+[[lean_lib]]
+name = "NRS3HorizonteYM"

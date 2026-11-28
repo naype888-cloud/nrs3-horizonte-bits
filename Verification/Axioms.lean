@@ -1,0 +1,13 @@
+module
+
+import NRS3Horizonte
+
+#print axioms NRS3Horizonte.frontier_iff
+#print axioms NRS3Horizonte.vacuum_strictly_positive_four
+#print axioms NRS3Horizonte.single_bit_le_transverseEntropy
+#print axioms NRS3Horizonte.bits_on_boundary_of_rupture
+#print axioms NRS3Horizonte.transverseCount_eq
+#print axioms NRS3Horizonte.cubeEntropy_ge_transverseEntropy
+#print axioms NRS3Horizonte.cubeCosmologicalConstant_le_operational
+#print axioms NRS3Horizonte.coherence_limit_iff
+#print axioms NRS3Horizonte.fiber_bit_of_rupture
