@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/logo_horizon_bits.png"><img src="assets/claro/logo_horizon_bits.png" alt="Un carré parfait dont l'intérieur contient des bits : au centre un bit d'entropie log 2 ; en haut la vitesse limite c, en bas la constante de cohérence C_N, à gauche la dimension d supérieure ou égale à 4, à droite l'échelle de Planck ℓ_P ; légende : l'aire du bit égale 4 ℓ_P² log 2, aire de la fibre." width="520"></picture>
+
 # NRS³ · Horizon des bits
 
 ### Des bits sur la frontière, et la frontière des bits
