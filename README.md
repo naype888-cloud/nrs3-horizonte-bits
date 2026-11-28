@@ -120,12 +120,12 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 
 | Module | Théorème principal | Signification | `sorry` |
 |:---|:---|:---|:---:|
-| [`NRS3Horizonte/BitsFronteras.lean`](NRS3Horizonte/BitsFronteras.lean) | `bits_on_boundary_of_rupture` | Dès d ≥ 4 : défaut positif, aire au moins a², entropie au moins log 2 | `0 sorry` |
+| [`BitsFronteras.lean`](NRS3Horizonte/BitsFronteras.lean) | `bits_on_boundary_of_rupture` | Dès d ≥ 4 : défaut positif, aire au moins a², entropie au moins log 2 | `0 sorry` |
 | [`NRS3HorizonteYM.lean`](NRS3HorizonteYM.lean) | `mass_defect_bit_chain` | Masse de la fibre, défaut, aire et entropie du bit dans un seul énoncé | `0 sorry` |
-| [`NRS3Bekenstein/OperationalLimit.lean`](NRS3Bekenstein/OperationalLimit.lean) | `operational_area_ge_single_bit` | Aire d'une coupe au moins égale à l'aire d'un bit | `0 sorry` |
-| [`NRS3Bekenstein/BoundaryBits.lean`](NRS3Bekenstein/BoundaryBits.lean) | `bekenstein_bit_area_eq_fiber_area` | L'aire du bit est celle de la fibre | `0 sorry` |
-| [`NRS3DeSitter/StateCondition.lean`](NRS3DeSitter/StateCondition.lean) | `det_four` | Déterminant de Σ en 4 × 4 × 4 en fonction du plancher | `0 sorry` |
-| [`NRS3DeSitter/CubeHorizon.lean`](NRS3DeSitter/CubeHorizon.lean) | `cubeCosmologicalConstant_pos` | Constante cosmologique du cube strictement positive | `0 sorry` |
+| [`OperationalLimit.lean`](NRS3Bekenstein/OperationalLimit.lean) | `operational_area_ge_single_bit` | Aire d'une coupe au moins égale à l'aire d'un bit | `0 sorry` |
+| [`BoundaryBits.lean`](NRS3Bekenstein/BoundaryBits.lean) | `bekenstein_bit_area_eq_fiber_area` | L'aire du bit est celle de la fibre | `0 sorry` |
+| [`StateCondition.lean`](NRS3DeSitter/StateCondition.lean) | `det_four` | Déterminant de Σ en 4 × 4 × 4 en fonction du plancher | `0 sorry` |
+| [`CubeHorizon.lean`](NRS3DeSitter/CubeHorizon.lean) | `cubeCosmologicalConstant_pos` | Constante cosmologique du cube strictement positive | `0 sorry` |
 | [`SurgeryGapClosure.lean`](SurgeryGapClosure.lean) | `totalPhysicalGap_pos` | Écart spectral de masse total strictement positif | `0 sorry` |
 
 ### Portée
