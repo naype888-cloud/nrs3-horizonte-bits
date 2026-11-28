@@ -2,9 +2,9 @@
 
 <div align="center">
 
-# NRS³ · Horizon des bits
+# <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/titre_horizon_bits.png"><img src="assets/claro/titre_horizon_bits.png" alt="NRS^N³ · Horizon des bits. Des bits sur la frontière, et la frontière des bits." width="100%"></picture>
 
-### Des bits sur la frontière, et la frontière des bits
+### Un seul seuil, d ≥ 4, relie la frontière, le bit et l'horizon
 
 **Eduardo Nava Hernández**  
 *Vérification formelle en Lean 4 · `0 sorry` · axiomes canoniques du noyau*
