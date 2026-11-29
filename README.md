@@ -128,10 +128,6 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 | [`CubeHorizon.lean`](NRS3DeSitter/CubeHorizon.lean) | `cubeCosmologicalConstant_pos` | Constante cosmologique du cube strictement positive | `0 sorry` |
 | [`SurgeryGapClosure.lean`](SurgeryGapClosure.lean) | `totalPhysicalGap_pos` | Écart spectral de masse total strictement positif | `0 sorry` |
 
-### Portée
-
-Ce dépôt établit des inégalités, des équivalences et des positivités sur des objets discrets (cube ouvert, comptages de coupes, constante de cohérence). Il ne formalise pas un mécanisme dynamique de création des bits : il démontre le seuil d ≥ 4 et ce qui en découle pour la fibre, le bit et l'horizon.
-
 ---
 
 ## 🏛️ La mosaïque
