@@ -118,6 +118,10 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 
 ## 📚 Catalogue des modules Lean
 
+<details>
+<summary><b>📚 Catalogue des modules Lean (7 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | Module | Théorème principal | Signification | `sorry` |
 |:---|:---|:---|:---:|
 | [`BitsFronteras.lean`](NRS3Horizonte/BitsFronteras.lean) | `bits_on_boundary_of_rupture` | Dès d ≥ 4 : défaut positif, aire au moins a², entropie au moins log 2 | `0 sorry` |
@@ -127,6 +131,8 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 | [`StateCondition.lean`](NRS3DeSitter/StateCondition.lean) | `det_four` | Déterminant de Σ en 4 × 4 × 4 en fonction du plancher | `0 sorry` |
 | [`CubeHorizon.lean`](NRS3DeSitter/CubeHorizon.lean) | `cubeCosmologicalConstant_pos` | Constante cosmologique du cube strictement positive | `0 sorry` |
 | [`SurgeryGapClosure.lean`](SurgeryGapClosure.lean) | `totalPhysicalGap_pos` | Écart spectral de masse total strictement positif | `0 sorry` |
+
+</details>
 
 ---
 
@@ -139,11 +145,17 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 
 ## ⏱️ Chronologie
 
+<details>
+<summary><b>⏱️ Chronologie (3 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | Année | Résultat | Étape |
 |:---|:---|:---|
 | 2026 | Bits de frontière et aire minimale (`nrs3-bekenstein`) | Étape 3 |
 | 2026 | Horizon de de Sitter et loi d'aire (`nrs3-de-sitter`) | Étape 4 |
 | 2026 | Assemblage et pont vers la masse de la fibre | Étapes 1 et 2 |
+
+</details>
 
 ## 🛠️ Compilation et certification du noyau
 
