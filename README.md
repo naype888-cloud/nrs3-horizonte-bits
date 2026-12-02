@@ -29,7 +29,7 @@
 >
 > **2 · Le bit est la fibre.** L'aire d'un bit est a² = 4 ℓ_P² log 2, et toute coupe de frontière a une aire au moins égale à a².
 >
-> **3 · L'horizon majore les bits.** L'entropie du cube ouvert majore l'entropie des bits de Bekenstein, et la limite opérationnelle d'un bit majore la constante cosmologique Λ.
+> **3 · L'horizon majore les bits.** L'entropie du cube fermé N-dimensionnel (équivalent topologique de la boule ou sphère fermée N-dimensionnelle) majore l'entropie des bits de Bekenstein, et la limite opérationnelle d'un bit majore la constante cosmologique Λ.
 
 ---
 
@@ -48,7 +48,7 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 * **Le bit et l'aire minimale.** [`NRS3Bekenstein/OperationalLimit.lean`](NRS3Bekenstein/OperationalLimit.lean) (`operational_area_ge_single_bit`, `operational_minimal_area_eq`).
 * **Aire du bit égale aire de la fibre.** [`NRS3Bekenstein/BoundaryBits.lean`](NRS3Bekenstein/BoundaryBits.lean) (`bekenstein_bit_area_eq_fiber_area`, `boundaryBitsEntropy_pos`).
 * **Positivité du vide en 4 × 4 × 4.** [`NRS3DeSitter/StateCondition.lean`](NRS3DeSitter/StateCondition.lean) (`floor_lt_det_of_four_le`, `det_four`).
-* **Loi d'aire sur le cube ouvert.** [`NRS3DeSitter/CubeHorizon.lean`](NRS3DeSitter/CubeHorizon.lean) (`cubeEntropy_eq_area_mul`, `cubeCosmologicalConstant_pos`).
+* **Loi d'aire sur le cube fermé N-dimensionnel (équivalent topologique de la boule ou sphère fermée N-dimensionnelle).** [`NRS3DeSitter/CubeHorizon.lean`](NRS3DeSitter/CubeHorizon.lean) (`cubeEntropy_eq_area_mul`, `cubeCosmologicalConstant_pos`).
 * **Écart spectral de masse total.** [`SurgeryGapClosure.lean`](SurgeryGapClosure.lean) (`totalPhysicalGap_pos`).
 
 ---
@@ -105,7 +105,7 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 
 ### Étape 4 : L'horizon majore les bits
 
-> **Proposition 4.1 (Borne de l'horizon).** Pour M = numCross(n, c) ≥ 2, ℓ ≠ 0, dy ≥ 1, dz ≥ 1 et k ≥ 1, l'entropie des bits est majorée par l'entropie du cube ouvert, et la constante cosmologique du cube est majorée par 3π / (ℓ² · entropie des bits).
+> **Proposition 4.1 (Borne de l'horizon).** Pour M = numCross(n, c) ≥ 2, ℓ ≠ 0, dy ≥ 1, dz ≥ 1 et k ≥ 1, l'entropie des bits est majorée par l'entropie du cube fermé N-dimensionnel (équivalent topologique de la boule ou sphère fermée N-dimensionnelle), et la constante cosmologique du cube est majorée par 3π / (ℓ² · entropie des bits).
 
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/plaque_horizonte_etape4.png"><img src="assets/claro/plaque_horizonte_etape4.png" alt="Étape 4 : l'horizon majore les bits" width="100%"></picture>
@@ -134,12 +134,16 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 
 </details>
 
+### Portée
+
+Ce dépôt établit des inégalités, des équivalences et des positivités sur des objets discrets (cube fermé N-dimensionnel, équivalent topologique de la boule ou sphère fermée N-dimensionnelle, comptages de coupes, constante de cohérence). Il ne formalise pas un mécanisme dynamique de création des bits : il démontre le seuil d ≥ 4 et ce qui en découle pour la fibre, le bit et l'horizon.
+
 ---
 
 ## 🏛️ La mosaïque
 
 * [`nrs3-bekenstein`](https://github.com/naype888-cloud/nrs3-bekenstein) : combien de bits tient une frontière.
-* [`nrs3-de-sitter`](https://github.com/naype888-cloud/nrs3-de-sitter) : l'horizon de de Sitter et la constante cosmologique sur le cube ouvert.
+* [`nrs3-de-sitter`](https://github.com/naype888-cloud/nrs3-de-sitter) : l'horizon de de Sitter et la constante cosmologique sur le cube fermé N-dimensionnel (équivalent topologique de la boule ou sphère fermée N-dimensionnelle).
 * [`nava-robertson-schrodinger`](https://github.com/naype888-cloud/nava-robertson-schrodinger) : la bibliothèque `NavaRobertsonIndependent`, dont dépend ce dépôt.
 * [`YM-By-Perelmans-surgery-method`](https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method) : source des fichiers de la masse de la fibre.
 
