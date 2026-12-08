@@ -1,3 +1,4 @@
 module
 
 public import NRS3Horizonte.BitsFronteras
+public import NRS3Horizonte.YukawaStaggeredChain

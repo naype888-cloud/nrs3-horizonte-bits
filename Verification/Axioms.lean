@@ -11,3 +11,9 @@ import NRS3Horizonte
 #print axioms NRS3Horizonte.cubeCosmologicalConstant_le_operational
 #print axioms NRS3Horizonte.coherence_limit_iff
 #print axioms NRS3Horizonte.fiber_bit_of_rupture
+#print axioms NRS3Horizonte.YukawaStaggeredChain.staggeredHamiltonian_hermitian
+#print axioms NRS3Horizonte.YukawaStaggeredChain.mass_le_norm_eigenvalue_sub
+#print axioms NRS3Horizonte.YukawaStaggeredChain.exists_eigenvalue_norm_sub_eq
+#print axioms NRS3Horizonte.YukawaStaggeredChain.yukawaHamiltonian_vev_zero
+#print axioms NRS3Horizonte.YukawaStaggeredChain.yukawaMass_le_norm_eigenvalue_sub
+#print axioms NRS3Horizonte.YukawaStaggeredChain.exists_eigenvalue_norm_sub_eq_yukawaMass

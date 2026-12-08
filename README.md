@@ -119,7 +119,7 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 ## 📚 Catalogue des modules Lean
 
 <details>
-<summary><b>📚 Catalogue des modules Lean (7 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<summary><b>📚 Catalogue des modules Lean (8 lignes) — <i>Cliquer pour déplier</i></b></summary>
 <br>
 
 | Module | Théorème principal | Signification | `sorry` |
@@ -131,6 +131,7 @@ Ce dépôt réunit en un seul projet `nrs3-bekenstein` (combien de bits tient un
 | [`StateCondition.lean`](NRS3DeSitter/StateCondition.lean) | `det_four` | Déterminant de Σ en 4 × 4 × 4 en fonction du plancher | `0 sorry` |
 | [`CubeHorizon.lean`](NRS3DeSitter/CubeHorizon.lean) | `cubeCosmologicalConstant_pos` | Constante cosmologique du cube strictement positive | `0 sorry` |
 | [`SurgeryGapClosure.lean`](SurgeryGapClosure.lean) | `totalPhysicalGap_pos` | Écart spectral de masse total strictement positif | `0 sorry` |
+| [`YukawaStaggeredChain.lean`](NRS3Horizonte/YukawaStaggeredChain.lean) | `exists_eigenvalue_norm_sub_eq_yukawaMass` | Masse de Yukawa alternée (Kogut–Susskind) sur la chaîne de liaisons fortes de Physlib : écart spectral d'au moins 2 \|y v\|, exactement 2 \|y v\| si 4 divise N | `0 sorry` |
 
 </details>
 
@@ -171,7 +172,7 @@ lake env lean Verification/AxiomsYM.lean
 
 Les fichiers [`Verification/Axioms.lean`](Verification/Axioms.lean) et [`Verification/AxiomsYM.lean`](Verification/AxiomsYM.lean) impriment les axiomes de chaque théorème : seuls `propext`, `Classical.choice` et `Quot.sound` apparaissent, aucun axiome n'est déclaré et le code ne contient aucun `sorry`. La bibliothèque `NavaRobertsonIndependent` est récupérée à la révision `354921a`, fixée dans le fichier de configuration de lake.
 
-Provenance : `NRS3Bekenstein/`, `NRS3DeSitter/` et les fichiers de la masse de la fibre (`FibreSurgery.lean`, `FibreBand.lean`, `SpectralGap.lean`, `TreeBound.lean`, `PolymerBound.lean`, `Z2AreaLaw.lean`, `AreaBound.lean`, `AreaLawBound.lean`, `CubeAreaLaw.lean`, `SurgeryGapClosure.lean`) sont des copies sans modification ; seuls `NRS3Horizonte/BitsFronteras.lean` et `NRS3HorizonteYM.lean` sont nouveaux.
+Provenance : `NRS3Bekenstein/`, `NRS3DeSitter/` et les fichiers de la masse de la fibre (`FibreSurgery.lean`, `FibreBand.lean`, `SpectralGap.lean`, `TreeBound.lean`, `PolymerBound.lean`, `Z2AreaLaw.lean`, `AreaBound.lean`, `AreaLawBound.lean`, `CubeAreaLaw.lean`, `SurgeryGapClosure.lean`) sont des copies sans modification ; seuls `NRS3Horizonte/BitsFronteras.lean`, `NRS3Horizonte/YukawaStaggeredChain.lean` et `NRS3HorizonteYM.lean` sont nouveaux.
 
 ## 📜 Licence
 
